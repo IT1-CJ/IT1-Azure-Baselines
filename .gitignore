@@ -1,0 +1,14 @@
+# Scratch files that sometimes land in Cloud Shell
+*.tmp
+/tmp/
+
+# Don't commit client-specific override files
+*.local.sh
+*.override.sh
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+*.swp
